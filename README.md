@@ -1,5 +1,10 @@
 # TP 2 — Accès Web avec noVNC
 
+Réalisé par : Gana Diop et Awa War
+
+Classe : L3 GLSI A
+
+
 [← TP VNC](../01-VNC/README.md) · [Accueil du projet](../README.md) · [Commandes](commandes.md) · [Questions de réflexion](reflexion.md)
 
 ## 1. Introduction
